@@ -11,6 +11,17 @@
 
 ---
 
+## 💼 Hire Me on Fiverr
+
+Need custom pipelines, deduplication workflows, or data quality audits for your team? Hire me directly on Fiverr:
+
+* 🚀 **BigQuery SQL Pipeline:** [Order Google BigQuery SQL Pipeline & Data Quality Audit](https://www.fiverr.com/ananyaja)  
+  *Custom BigQuery SQL scripts, `ROW_NUMBER()` deduplication, safe type-casting, non-destructive `dq_issues` quarantine, and executive PDF audit reports.*
+* 🐍 **Python CSV & Excel Cleanup:** [Order Python CSV & Excel Data Cleaning & Audit](https://www.fiverr.com/ananyaja)  
+  *Automated Python/Pandas data formatting, deduplication, schema validation, and missing-data imputation.*
+
+---
+
 ## Table of Contents
 1. [Problem Statement & Solution](#1-problem-statement--solution)
 2. [Pipeline Architecture](#2-pipeline-architecture)
@@ -52,7 +63,8 @@ Raw operational exports frequently suffer from silent data corruption—duplicat
                                                                    │ • Before/After Scorecard  │
                                                                    │ • Root-Cause Fixes        │
                                                                    └───────────────────────────┘
-             
+
+```
 ## 3. Repository Structure
 
 Plaintext
@@ -84,6 +96,8 @@ clean-data-pipeline/
 
 Execute the complete BigQuery dataset creation, raw seeding, and cleaning transformation directly from Google Cloud Shell:
 
+Bash
+
 ```shell
 # 1. Clone the repository
 git clone [https://github.com/ananyaja/clean-data-pipeline.git](https://github.com/ananyaja/clean-data-pipeline.git)
@@ -111,10 +125,10 @@ bq --location=asia-south1 query --use_legacy_sql=false < sql/bigquery_orders_cle
 
 ## 8. Credits & Acknowledgments
 
-- **Author & Maintainer:** Ananyaja Debadipta — *Independent Data Analysis Researcher* ([GitHub](https://github.com/ananyaja))
-- **AI Collaboration:** Developed and structured in collaboration with **Google Gemini**, assisting with BigQuery SQL optimization, data-quality governance design, CLI workflow debugging, and technical documentation.
+- **Google Gemini:** AI engineering collaborator for BigQuery SQL architecture, data-quality governance design, CLI workflow troubleshooting, and technical documentation.
+- **GitHub:** Version control, open-source repository hosting, and automated contributor/license attribution.
 
 ## 9. License
 
-This project is licensed under the **MIT License** — see the [`LICENSE`](LICENSE) file for full details.
+This project is licensed under the **MIT License** — see the [`LICENSE`](LICENSE) file for full details. 
 
