@@ -67,9 +67,7 @@ Raw operational exports frequently suffer from silent data corruption—duplicat
 ```
 ## 3. Repository Structure
 
-Plaintext
-
-```
+```text
 clean-data-pipeline/
 ├── LICENSE                                    # MIT License
 ├── README.md                                  # Project documentation, architecture, and takeaways
@@ -96,11 +94,9 @@ clean-data-pipeline/
 
 Execute the complete BigQuery dataset creation, raw seeding, and cleaning transformation directly from Google Cloud Shell:
 
-Bash
-
 ```shell
 # 1. Clone the repository
-git clone [https://github.com/ananyaja/clean-data-pipeline.git](https://github.com/ananyaja/clean-data-pipeline.git)
+git clone https://github.com/ananyaja/clean-data-pipeline.git
 cd clean-data-pipeline
 
 # 2. Set your target GCP project
